@@ -1,1 +1,0 @@
-This is the general documentation for usage and development on the SelfDevTV broadcasting system.
