@@ -4,13 +4,11 @@ The project is split in two different parts: the frontend, which sits in the `ap
 
 # Getting started
 
-## Package manager
-
-This project is currently using `pnpm` as a package manager. Be sure to use it too, to ensure proper module resolution. Documentation can be found at [https://pnpm.io/](https://pnpm.io/).
-
 ## Requirements
 
 You need Docker to develop on this project easily.
+
+This project is currently using `pnpm` as a package manager. Be sure to use it too, to ensure proper module resolution. Documentation can be found at [https://pnpm.io/](https://pnpm.io/).
 
 ## Getting started with code
 
