@@ -10,7 +10,7 @@ You need Docker to develop on this project easily.
 
 This project is currently using `pnpm` as a package manager. Be sure to use it too, to ensure proper module resolution. Documentation can be found at [https://pnpm.io/](https://pnpm.io/).
 
-## Getting started with code
+## Development workflow
 
 First, run the database in the background using Docker.
 
