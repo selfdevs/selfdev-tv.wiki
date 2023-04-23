@@ -1,6 +1,6 @@
 # Accessing the Broadcast Console
 
-Go to the [http://bc.talpa-world.com:5173](console) in your favorite browser.
+Go to the [console](http://bc.talpa-world.com:5173) in your favorite browser.
 
 Input your broadcaster password to login. You will be redirected to the main screen, the mosaic.
 
