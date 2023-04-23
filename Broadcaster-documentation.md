@@ -28,7 +28,7 @@ On the bottom, it's the control panel.
 
 ## The control panel
 
-<img width="100%" alt="Screenshot 2023-04-23 at 15 00 47" src="https://user-images.githubusercontent.com/23266335/233841301-73c4a98a-4203-4fbf-a061-d86de433ac38.png">
+<img width="100%" alt="Screenshot 2023-04-23 at 18 40 27" src="https://user-images.githubusercontent.com/23266335/233852672-4db9d452-b419-4181-9070-0e8ededdb32b.png">
 
 The 4 gray/yellow buttons on the left, labelled `fallback`, `scheduled`, `slot1` and `slot2` are to switch between scenes. ⚠️ Clicking on one of those will immediately change the scene for the output (aka. program) view.
 
