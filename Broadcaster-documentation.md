@@ -4,7 +4,9 @@ Go to the [console](http://bc.talpa-world.com:5173) in your favorite browser.
 
 Input your broadcaster password to login. You will be redirected to the main screen, the mosaic.
 
-## Layout
+# Layout
+
+## Previews
 
 On the top left corner, those 4 previews are the 4 scenes available to stream to the output.
 
